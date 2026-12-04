@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Shifna A M - Computer Science Engineering Student. Specializing in Software Development, Web Technologies, Generative AI, Cloud Computing, DevOps, and Prompt Engineering.">
+    <title>Shifna A M | Computer Science Engineering Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container navbar">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text">Shifna A M</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Home Section -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content reveal-left">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Available for Internships & Projects</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-highlight">Shifna A M</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Computer Science Engineering Student</h2>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary" id="hero-btn-projects">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">Contact Me</a>
+                        <a href="#" class="btn btn-outline" id="hero-btn-resume" target="_blank" rel="noopener noreferrer">
+                            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Resume
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" id="social-github" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shifna-am-" target="_blank" rel="noopener noreferrer" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="mailto:shifnaabdulgafooram@gmail.com" class="social-link" id="social-email" aria-label="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-right">
+                    <div class="code-card">
+                        <div class="code-card-header">
+                            <div class="code-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="code-filename">student.js</span>
+                        </div>
+                        <pre class="code-content"><code><span class="code-keyword">const</span> student = {
+  name: <span class="code-string">"Shifna A M"</span>,
+  major: <span class="code-string">"Computer Science & Eng."</span>,
+  year: <span class="code-number">4</span>,
+  interests: [
+    <span class="code-string">"Web Dev & DevOps"</span>,
+    <span class="code-string">"Generative AI & Prompt Eng."</span>,
+    <span class="code-string">"Cloud Computing"</span>
+  ],
+  isLearning: <span class="code-boolean">true</span>,
+  solveProblem: <span class="code-function">function</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">"Clean, efficient code"</span>;
+  }
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text reveal-left">
+                        <p class="about-paragraph">
+                            I'm <strong>Shifna A M</strong>, a fourth-year B.Tech Computer Science Engineering student at <strong>Government Engineering College (GEC) Palakkad</strong>, affiliated with <strong>APJ Abdul Kalam Technological University (KTU)</strong>, and an aspiring Software Engineer.
+                        </p>
+                        <p class="about-paragraph">
+                            I've explored various areas of technology, including web development, programming, databases, Generative AI, cloud computing, DevOps, and prompt engineering. I've built several practical projects both independently and with friends, gaining hands-on experience while learning through experimentation.
+                        </p>
+                        <p class="about-paragraph">
+                            I'm currently focused on strengthening my skills, exploring new technologies, and building meaningful solutions as I work towards becoming a well-rounded software engineer.
+                        </p>
+                    </div>
+
+                    <div class="about-stats reveal-right">
+                        <div class="stat-card" id="stat-year">
+                            <div class="stat-number">4th</div>
+                            <div class="stat-label">Year CSE Student</div>
+                        </div>
+                        <div class="stat-card" id="stat-gpa">
+                            <div class="stat-number">6.95 / 10</div>
+                            <div class="stat-label">Cumulative CGPA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section bg-alt" id="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Technical Proficiency</span>
+                    <h2 class="section-title">Skills & Technologies</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Category 1: Languages -->
+                    <div class="skill-category reveal-up">
+                        <div class="category-header">
+                            <svg class="category-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            <h3 class="category-title">Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">C <small>(Intermediate)</small></span>
+                            <span class="skill-pill">Python <small>(Intermediate)</small></span>
+                            <span class="skill-pill">Java <small>(Beginner)</small></span>
+                            <span class="skill-pill">SQL <small>(Beginner)</small></span>
+                            <span class="skill-pill">JavaScript <small>(Beginner)</small></span>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Web Development -->
+                    <div class="skill-category reveal-up" style="animation-delay: 0.1s;">
+                        <div class="category-header">
+                            <svg class="category-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                            <h3 class="category-title">Web Technologies</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Tools, Cloud & DevOps -->
+                    <div class="skill-category reveal-up" style="animation-delay: 0.2s;">
+                        <div class="category-header">
+                            <svg class="category-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                            <h3 class="category-title">Tools, Cloud & DevOps</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">GitHub</span>
+                            <span class="skill-pill">VS Code</span>
+                            <span class="skill-pill">AWS</span>
+                            <span class="skill-pill">Cloud Computing</span>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: AI & CS Fundamentals -->
+                    <div class="skill-category reveal-up" style="animation-delay: 0.3s;">
+                        <div class="category-header">
+                            <svg class="category-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                            <h3 class="category-title">AI & CS Fundamentals</h3>
+                        </div>
+                        <div class="skills-list">
+                            <span class="skill-pill">Generative AI</span>
+                            <span class="skill-pill">Prompt Engineering</span>
+                            <span class="skill-pill">Machine Learning</span>
+                            <span class="skill-pill">Deep Learning</span>
+                            <span class="skill-pill">Continual Learning</span>
+                            <span class="skill-pill">Active Learning</span>
+                            <span class="skill-pill">DBMS</span>
+                            <span class="skill-pill">Operating Systems (OS)</span>
+                            <span class="skill-pill">Computer Networks (CN)</span>
+                            <span class="skill-pill">OOP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Portfolio Highlights</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                    
+                    <!-- Project Filter Tabs -->
+                    <div class="project-tabs-container">
+                        <button class="project-tab-btn active" data-filter="all" id="tab-all">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+                            All Projects
+                        </button>
+                        <button class="project-tab-btn" data-filter="independent" id="tab-independent">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Independent Projects
+                        </button>
+                        <button class="project-tab-btn" data-filter="group" id="tab-group">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            Group Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Category 1: Independent Projects -->
+                <div class="project-category-wrapper" id="category-independent">
+                    <div class="project-category-header">
+                        <h3 class="project-category-title">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-highlight"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            Independent Projects
+                        </h3>
+                        <span class="project-category-badge badge-independent">Individual</span>
+                    </div>
+
+                    <div class="projects-grid">
+                        <!-- Project 1: BookHub -->
+                        <article class="project-card reveal-up" id="project-bookhub">
+                            <div class="project-header">
+                                <h3 class="project-title">BookHub – Library Management System</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    A comprehensive library management system designed to streamline book cataloging, user authentication, and borrowing records.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Web APIs</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-bookhub-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-bookhub-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 2: Habit Tracker -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.1s;" id="project-habit-tracker">
+                            <div class="project-header">
+                                <h3 class="project-title">Habit Tracker</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    A minimal and responsive web application for building consistent daily routines, setting goals, and tracking progress over time.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">LocalStorage</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-habittracker-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-habittracker-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Personal Portfolio Website -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.2s;" id="project-portfolio">
+                            <div class="project-header">
+                                <h3 class="project-title">Personal Portfolio Website</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    A modern personal portfolio website built with vanilla web technologies to highlight technical skills, academic timeline, and projects.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-portfolio-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-portfolio-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 2: Group Projects -->
+                <div class="project-category-wrapper" id="category-group">
+                    <div class="project-category-header">
+                        <h3 class="project-category-title">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-highlight"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            Group Projects
+                        </h3>
+                        <span class="project-category-badge badge-group">Collaborative</span>
+                    </div>
+
+                    <div class="projects-grid">
+                        <!-- Project 1: Exam Seating Arrangement System -->
+                        <article class="project-card reveal-up" id="project-exam-seating">
+                            <div class="project-header">
+                                <h3 class="project-title">Exam Seating Arrangement System</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    An automated seating arrangement system built for managing exam hall allocations, invigilator assignments, and student seat layouts.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Web Technologies</span>
+                                    <span class="tech-tag">Database Management</span>
+                                    <span class="tech-tag">Authentication</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-examseating-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-examseating-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 2: Uncertainty-Driven Learning Framework -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.1s;" id="project-uncertainty-framework">
+                            <div class="project-header">
+                                <h3 class="project-title">Uncertainty-Driven Learning Framework</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    A machine learning framework integrating uncertainty estimation methods to optimize active learning and enhance model reliability.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Machine Learning</span>
+                                    <span class="tech-tag">Deep Learning</span>
+                                    <span class="tech-tag">Active Learning</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-uncertainty-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-uncertainty-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Vazhi App -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.2s;" id="project-vazhi">
+                            <div class="project-header">
+                                <h3 class="project-title">Vazhi App</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    A collaborative application created to assist users with navigation, local route guidance, and travel planning.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Web APIs</span>
+                                    <span class="tech-tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-vazhi-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-vazhi-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 4: Solar System Explorer -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.3s;" id="project-solar-system">
+                            <div class="project-header">
+                                <h3 class="project-title">Solar System Explorer</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    An interactive web visualization tool designed to explore planetary orbits and space science concepts dynamically.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Web Graphics</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-solar-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-solar-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Project 5: LearnWise AI -->
+                        <article class="project-card reveal-up" style="animation-delay: 0.4s;" id="project-learnwise">
+                            <div class="project-header">
+                                <h3 class="project-title">LearnWise AI</h3>
+                            </div>
+                            <div class="project-body">
+                                <p class="project-description">
+                                    An AI-assisted learning platform built to provide personalized educational guidance, interactive study aids, and feedback.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Generative AI</span>
+                                    <span class="tech-tag">Prompt Engineering</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">Web Tech</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link" id="project-learnwise-github">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="#" class="project-link link-primary" id="project-learnwise-demo">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                    Live Demo
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section bg-alt" id="education">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Academic Qualification</span>
+                    <h2 class="section-title">Education & Certifications</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">4th Year (Pursuing)</div>
+                            <h3 class="timeline-title">B.Tech in Computer Science & Engineering</h3>
+                            <div class="timeline-institution">Government Engineering College (GEC) Palakkad | APJ KTU</div>
+                            <p class="timeline-description">
+                                <strong>Current CGPA:</strong> 6.95 / 10<br>
+                                <strong>Key Focus:</strong> Web Development, Databases, Generative AI, Cloud Computing, DevOps, and Prompt Engineering.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2021 - 2023</div>
+                            <h3 class="timeline-title">Higher Secondary Education (HSE)</h3>
+                            <div class="timeline-institution">HMYHSS Manjeri</div>
+                            <p class="timeline-description">
+                                <strong>Score:</strong> Full A+ (97.06%)<br>
+                                <strong>Stream:</strong> Science Stream
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2021</div>
+                            <h3 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h3>
+                            <div class="timeline-institution">HMYHSS Manjeri</div>
+                            <p class="timeline-description">
+                                <strong>Score:</strong> Passed with Full A+
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info reveal-left">
+                        <h3 class="contact-info-title">Let's Connect</h3>
+                        <p class="contact-info-text">
+                            I am currently looking for summer internship opportunities, collaborative open-source projects, or software developer roles. Feel free to send me a message!
+                        </p>
+
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:shifnaabdulgafooram@gmail.com" class="contact-val">shifnaabdulgafooram@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/shifna-am-" target="_blank" rel="noopener noreferrer" class="contact-val">linkedin.com/in/shifna-am-</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="contact-details">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-val">Manjeri, Malappuram, Kerala, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container reveal-right">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Your Name</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Your Email</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="e.g. john@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Inquiry / Opportunity" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="Hello Shifna, I came across your portfolio and..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                                Send Message
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="footer-logo">&lt;/&gt; Shifna A M</a>
+                <p class="footer-copy">&copy; 2026 Shifna A M. Designed & built with HTML, CSS, and JS.</p>
+            </div>
+            
+            <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to Top">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
